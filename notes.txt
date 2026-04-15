@@ -1,0 +1,9 @@
+Đây là repo dữ liệu mẫu để luyện tập đọc và ghi file trong Python.
+
+Các thao tác có thể luyện:
+- Mở file bằng open()
+- Đọc nội dung bằng read(), readline(), readlines()
+- Ghi file bằng write()
+- Làm việc với đường dẫn bằng os.path và pathlib
+- Đọc JSON bằng json.load()
+- Đọc CSV bằng csv.DictReader()
